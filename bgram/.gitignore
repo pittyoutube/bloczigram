@@ -1,0 +1,7 @@
+config.env
+*.keystore
+*.apk
+*.jar
+.build.*/
+tools/
+__pycache__/

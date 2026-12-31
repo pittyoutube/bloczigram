@@ -1,0 +1,15 @@
+config.env
+*.keystore
+*.apk
+*.jar
+.build.*/
+/tools/
+__pycache__/
+
+config.env*
+*.jks
+*.keystore
+
+config.env*
+*.jks
+*.keystore

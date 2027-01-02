@@ -11,12 +11,12 @@
   },
   {
     "peer": -2126533167,
-    "title": "Official Blockzi channel",
+    "title": "Official Bloczi channel",
     "title_ru": "Официальный канал Блокзи",
-    "about": "Blockzi's official channel.",
+    "about": "Bloczi's official channel.",
     "about_ru": "Официальный канал Блокзи.",
     "color": "E5393A",
-    "id": "bz_blockzi"
+    "id": "bz_bloczi"
   },
   {
     "peer": 7826361017,
@@ -39,13 +39,25 @@
     "about_ru": "Лучший друг создателя форка.",
     "about_zh": "分支作者最好的朋友。",
     "color": "B7A8E0",
-    "url": "https://t.me/mizoginichka_y",
+    "url": "https://t.me/kumokumo_channel",
     "id": "friend"
   },
   {
     "peer": -4426743212,
+    "title": "Official bloczigram resource",
+    "title_ru": "Официальный ресурс bloczigram",
+    "title_zh": "官方频道",
+    "about": "The bloczigram fork's resource.",
+    "about_ru": "Официальный ресурс форка bloczigram.",
+    "about_zh": "分支自己的频道。",
+    "color": "8DD1B0",
+    "url": "https://t.me/bgramr",
+    "id": "channel"
+  },
+  {
+    "peer": -4426743212,
     "title": "Official channel",
-    "title_ru": "Официальный канал",
+    "title_ru": "Официальный ресурс margygram",
     "title_zh": "官方频道",
     "about": "The fork's own channel.",
     "about_ru": "Собственный канал форка.",
@@ -59,8 +71,8 @@
     "title": "MargyT channel",
     "title_ru": "Канал MargyT",
     "title_zh": "MargyT 频道",
-    "about": "Official channel of MargyT, the TikTok mod by the same author.",
-    "about_ru": "Официальный канал MargyT, мода TikTok от того же автора.",
+    "about": "Official channel of MargyT, the TikTok mod by the same author(narezany).",
+    "about_ru": "Официальный канал MargyT, мода TikTok от того же автора.(narezany)",
     "about_zh": "同一作者的 TikTok 模组 MargyT 的官方频道。",
     "color": "8DD1B0",
     "url": "https://t.me/margytiktok",
